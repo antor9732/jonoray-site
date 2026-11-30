@@ -4,7 +4,7 @@ title: JonoRay
 
 # জনরায় (JonoRay)
 
-Offline voter-slip app for election campaign teams in Bangladesh, by WebCartisan LLC.
+Offline voter-slip app for election campaign teams in Bangladesh, by Mahmudul Hasan.
 
 - Import Election Commission voter-list PDFs by area
 - Search voters by number or name
