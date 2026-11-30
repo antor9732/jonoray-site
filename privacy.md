@@ -4,7 +4,7 @@ title: JonoRay Privacy Policy
 
 # JonoRay (জনরায়) — Privacy Policy
 
-Last updated: 29 November 2026 · Publisher: WebCartisan LLC
+Last updated: 29 November 2026 · Publisher: MD MAHMUDUL HASAN
 
 JonoRay is an offline voter-slip app for election campaign teams in Bangladesh. It has no server. This policy explains what the app uses and why.
 
@@ -31,7 +31,7 @@ Use Settings → "সব ডেটা মুছুন" (delete all data) in the 
 
 ## Contact
 
-WebCartisan LLC — mahmudul47.webcartisan@gmail.com
+MD MAHMUDUL HASAN — mahmudul47.webcartisan@gmail.com
 
 ---
 
