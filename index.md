@@ -14,4 +14,4 @@ Offline voter-slip app for election campaign teams in Bangladesh, by Mahmudul Ha
 নির্বাচনী প্রচারণা দলের জন্য অফলাইন ভোটার স্লিপ অ্যাপ: ভোটার তালিকার PDF ইমপোর্ট, নাম বা নম্বর দিয়ে খোঁজা, আর ব্লুটুথ থার্মাল প্রিন্টারে প্রার্থীর নাম ও প্রতীকসহ স্লিপ প্রিন্ট।
 
 - [Privacy Policy / প্রাইভেসি পলিসি](privacy.html)
-- Contact: mahmudul47.webcartisan@gmail.com
+- Contact: mahmudul.cse47@gmail.com
