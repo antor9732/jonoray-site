@@ -16,7 +16,7 @@ JonoRay is an offline voter-slip app for election campaign teams in Bangladesh. 
 
 ## Sharing
 
-- We do not collect, sell or share any personal data. The app sends nothing about you to WebCartisan or to any third party.
+- We do not collect, sell or share any personal data. The app sends nothing about you to the developer or to any third party.
 - Google Sign-In is provided by Google and covered by Google's own privacy policy.
 - The app makes a plain HTTPS request to check the current time (no personal data).
 - Team data sharing (QR / Wi-Fi) goes directly from phone to phone.
@@ -31,7 +31,7 @@ Use Settings → "সব ডেটা মুছুন" (delete all data) in the 
 
 ## Contact
 
-MD MAHMUDUL HASAN — mahmudul47.webcartisan@gmail.com
+MD MAHMUDUL HASAN — mahmudul.cse47@gmail.com
 
 ---
 
